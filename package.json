@@ -9,7 +9,7 @@
     "start": "next start",
     "typecheck": "next typegen && tsc --noEmit",
     "db:migrate": "node scripts/migrate-db.ts",
-    "deploy:oci": "gh workflow run deploy.yml --repo SendQuiz/SendQuiz-WEB --ref main",
+    "deploy:oci": "gh workflow run deploy.yml --repo imgobot/sendquiz-web --ref main",
     "lint": "oxlint --max-warnings 0",
     "test": "vitest run",
     "test:watch": "vitest",
